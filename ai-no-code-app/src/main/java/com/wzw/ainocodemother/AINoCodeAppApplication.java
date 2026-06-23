@@ -9,8 +9,8 @@ import org.springframework.cache.annotation.EnableCaching;
 @SpringBootApplication(exclude = {RedisEmbeddingStoreAutoConfiguration.class})
 @MapperScan("com.wzw.ainocodemother.mapper")
 @EnableCaching
-public class YuAiCodeAppApplication {
+public class AINoCodeAppApplication {
     public static void main(String[] args) {
-        SpringApplication.run(YuAiCodeAppApplication.class, args);
+        SpringApplication.run(AINoCodeAppApplication.class, args);
     }
 }

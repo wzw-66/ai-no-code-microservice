@@ -1,5 +1,6 @@
 D:\code\java\ai-no-code-mother\ai-no-code-microservice\ai-no-code-app\src\main\java\com\wzw\ainocodemother\ai\AiCodeGeneratorServiceFactory.java
 D:\code\java\ai-no-code-mother\ai-no-code-microservice\ai-no-code-app\src\main\java\com\wzw\ainocodemother\ai\AiCodeGenTypeRoutingServiceFactory.java
+D:\code\java\ai-no-code-mother\ai-no-code-microservice\ai-no-code-app\src\main\java\com\wzw\ainocodemother\AINoCodeAppApplication.java
 D:\code\java\ai-no-code-mother\ai-no-code-microservice\ai-no-code-app\src\main\java\com\wzw\ainocodemother\aop\AuthInterceptor.java
 D:\code\java\ai-no-code-mother\ai-no-code-microservice\ai-no-code-app\src\main\java\com\wzw\ainocodemother\config\RedisCacheManagerConfig.java
 D:\code\java\ai-no-code-mother\ai-no-code-microservice\ai-no-code-app\src\main\java\com\wzw\ainocodemother\controller\AppController.java
@@ -32,4 +33,3 @@ D:\code\java\ai-no-code-mother\ai-no-code-microservice\ai-no-code-app\src\main\j
 D:\code\java\ai-no-code-mother\ai-no-code-microservice\ai-no-code-app\src\main\java\com\wzw\ainocodemother\service\impl\ChatHistoryServiceImpl.java
 D:\code\java\ai-no-code-mother\ai-no-code-microservice\ai-no-code-app\src\main\java\com\wzw\ainocodemother\service\impl\ProjectDownloadServiceImpl.java
 D:\code\java\ai-no-code-mother\ai-no-code-microservice\ai-no-code-app\src\main\java\com\wzw\ainocodemother\service\ProjectDownloadService.java
-D:\code\java\ai-no-code-mother\ai-no-code-microservice\ai-no-code-app\src\main\java\com\wzw\ainocodemother\YuAiCodeAppApplication.java
