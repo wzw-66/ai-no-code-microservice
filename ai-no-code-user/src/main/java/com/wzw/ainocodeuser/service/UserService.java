@@ -2,10 +2,10 @@ package com.wzw.ainocodeuser.service;
 
 import com.mybatisflex.core.query.QueryWrapper;
 import com.mybatisflex.core.service.IService;
-import com.wzw.ainocodeuser.model.dto.user.UserQueryRequest;
-import com.wzw.ainocodeuser.model.entity.User;
-import com.wzw.ainocodeuser.model.vo.LoginUserVO;
-import com.wzw.ainocodeuser.model.vo.UserVO;
+import com.wzw.ainocodemother.model.dto.user.UserQueryRequest;
+import com.wzw.ainocodemother.model.entity.User;
+import com.wzw.ainocodemother.model.vo.LoginUserVO;
+import com.wzw.ainocodemother.model.vo.UserVO;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.stereotype.Service;
 

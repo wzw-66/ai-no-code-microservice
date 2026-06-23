@@ -6,7 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.ComponentScan;
 
 @SpringBootApplication
-@MapperScan("com.wzw.ainocodeuser.mapper")
+@MapperScan("com.wzw.ainocodemother.mapper")
 @ComponentScan("com.wzw")
 public class YuAiCodeUserApplication {
     public static void main(String[] args) {

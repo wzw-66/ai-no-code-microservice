@@ -1,11 +1,11 @@
 package com.wzw.ainocodeuser.aop;
 
 
-import com.wzw.ainocodeuser.annotation.AuthCheck;
-import com.wzw.ainocodeuser.exception.BusinessException;
-import com.wzw.ainocodeuser.exception.ErrorCode;
-import com.wzw.ainocodeuser.model.entity.User;
-import com.wzw.ainocodeuser.model.enums.UserRoleEnum;
+import com.wzw.ainocodemother.annotation.AuthCheck;
+import com.wzw.ainocodemother.exception.BusinessException;
+import com.wzw.ainocodemother.exception.ErrorCode;
+import com.wzw.ainocodemother.model.entity.User;
+import com.wzw.ainocodemother.model.enums.UserRoleEnum;
 import com.wzw.ainocodeuser.service.UserService;
 import jakarta.annotation.Resource;
 import jakarta.servlet.http.HttpServletRequest;

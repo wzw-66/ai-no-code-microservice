@@ -1,7 +1,7 @@
 package com.wzw.ainocodeuser.mapper;
 
 import com.mybatisflex.core.BaseMapper;
-import com.wzw.ainocodeuser.model.entity.User;
+import com.wzw.ainocodemother.model.entity.User;
 
 /**
  * 用户 映射层。
