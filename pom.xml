@@ -11,7 +11,7 @@
     <modules>
         <module>ai-no-code-common</module>
         <module>ai-no-code-model</module>
-        <module>yu-ai-code-client</module>
+        <module>ai-no-code-client</module>
         <module>ai-no-code-user</module>
         <module>ai-no-code-app</module>
         <module>ai-no-code-ai</module>

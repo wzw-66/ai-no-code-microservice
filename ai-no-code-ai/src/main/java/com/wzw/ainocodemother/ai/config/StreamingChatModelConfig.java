@@ -1,6 +1,5 @@
 package com.wzw.ainocodemother.ai.config;
 
-import com.wzw.ainocodemother.monitor.AiModelMonitorListener;
 import dev.langchain4j.model.chat.StreamingChatModel;
 import dev.langchain4j.model.openai.OpenAiStreamingChatModel;
 import jakarta.annotation.Resource;

@@ -23,6 +23,8 @@ public interface InnerUserService {
 
     UserVO getUserVO(User user);
 
+    boolean isAdmin(User user);
+
     // 静态方法，避免跨服务调用
     static User getLoginUser(HttpServletRequest request) {
         Object userObj = request.getSession().getAttribute(USER_LOGIN_STATE);
@@ -32,4 +34,6 @@ public interface InnerUserService {
         }
         return currentUser;
     }
+
+
 }
