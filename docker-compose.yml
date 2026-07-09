@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  higress-ai:
+    image: higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/all-in-one:latest
+    container_name: higress-ai
+    restart: unless-stopped
+    ports:
+      - "8001:8001"
+      - "8080:8080"
+      - "9443:8443"   # Windows 保留端口 8443，改用 9443
+    volumes:
+      - ./higress:/data
+    environment:
+      - O11Y=on

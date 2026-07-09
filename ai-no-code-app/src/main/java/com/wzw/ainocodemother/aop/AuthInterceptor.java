@@ -23,9 +23,6 @@ import org.springframework.web.context.request.ServletRequestAttributes;
 public class AuthInterceptor {
 
 
-    @Resource
-    @Lazy
-    private InnerUserService userService;
 
     /**
      * 校验登录

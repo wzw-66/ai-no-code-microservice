@@ -9,9 +9,9 @@ spring:
   # mysql
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://localhost:3306/yu_ai_code_mother
+    url: jdbc:mysql://localhost:3306/ai_no_code_mother
     username: root
-    password: 123456
+    password: wzw123456
   # redis
   data:
     redis:
@@ -33,9 +33,24 @@ server:
 springdoc:
   group-configs:
     - group: 'default'
-      packages-to-scan: com.yupi.yuaicodemother.controller
+      packages-to-scan: com.wzw.ainocodeuser.controller
 # knife4j
 knife4j:
   enable: true
   setting:
     language: zh_cn
+
+# Dubbo
+dubbo:
+  registry:
+    address: nacos://127.0.0.1:8848?username=nacos&password=nacos
+    register-mode: instance
+  protocol:
+    name: tri
+    port: 50051
+  consumer:
+    timeout: 60000
+  provider:
+    timeout: 60000
+  application:
+    qos-port: 22224
